@@ -1,5 +1,5 @@
 # Multiplates
-This repository contains materials to reproduce the evaluation section of the submitted paper "Minimising Source-Plate Swaps for Robotised Compound Dispensing in Microplates"
+This repository contains materials to reproduce the evaluation section of the paper "[Minimising Source-Plate Swaps for Robotised Compound Dispensing in Microplates](https://rdcu.be/eJh8V)"
 
 The materials include:
 
@@ -7,7 +7,7 @@ The materials include:
 2. Two synthetic datasets, `multiplate_dzn_files.zip` and `multiplate_dzn_files_2_only.zip`:
 
 	1. `multiplate_dzn_files.zip` is not used for the article. The number of connected source plates to a given compound combination is unrestricted
-	2. `multiplate_dzn_files_2_only.zip` is used for the evaluation in the article. The number of connected source plates to a given compound combination is limited by a maximum of 2
+	2. `multiplate_dzn_files_2_only.zip` is used for the evaluation in the article. The number of connected source plates to a given compound combination is limited to a maximum of 2
 3. Scripts and configuration files to run computational experiments
 4. Dataframes, logs and a Python Notebook with aggregated results
 
@@ -15,7 +15,7 @@ The materials include:
 ## Data generation
 The generated dataset is contained in files  `multiplate_dzn_files.zip` and `multiplates_models_evaluation.csv` (Dataset 1), `multiplate_dzn_files_2_only.zip` and `multiplates_models_evaluation_2_only.csv` (Dataset 2). Uncompress them and move to the next step of the evaluation.
 
-If you wish to generate datasets anew then:
+If you wish to generate datasets anew, then:
 
 1. Open a bash shell and position yourself in the directory containing the file `generate_multiplate_model.pl`
 2. Run SICStus Prolog from the terminal (version 4.6.0 or a more recent version) and execute the following commands:
@@ -30,7 +30,7 @@ Create the folder `multiplate_dzn_files` and/or `multiplate_dzn_files_2_only` if
 
 ## Executing computational experiments
 
-To execute the computational experiments first install and configure Python (version 3.7.0 or later), MiniZinc (version 2.8.0 or later) and Gurobi (version 11.0.3 or later). Make sure that the versions of installed solvers, Chuffed, CP-SAT and Gurobi, are matched the versions written in the configuration files `chuffed_config.mpc`, `cpsat_config.mpc` and `gurobi_config.mpc` respectively.
+To execute the computational experiments, first install and configure Python (version 3.7.0 or later), MiniZinc (version 2.8.0 or later) and Gurobi (version 11.0.3 or later). Make sure that the versions of installed solvers, Chuffed, CP-SAT and Gurobi, are matched the versions written in the configuration files `chuffed_config.mpc`, `cpsat_config.mpc` and `gurobi_config.mpc` respectively.
 
 Then:
 
